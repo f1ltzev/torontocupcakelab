@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacts — Toronto Cupcake</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style3.css">
+</head>
+<body class="page">
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="../index2.html" class="header__logo">Toronto Cupcake.</a>
+
+      <button class="header__burger" type="button" aria-label="Toggle menu" aria-expanded="false" data-burger>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+
+      <nav class="header__nav nav" data-nav>
+        <ul class="nav__list">
+          <li class="nav__item"><a href="../index2.html#menu" class="nav__link">Menu</a></li>
+          <li class="nav__item"><a href="../index2.html" class="nav__link">About us</a></li>
+          <li class="nav__item"><a href="index3.html" class="nav__link">Contacts</a></li>
+        </ul>
+      </nav>
+
+      <button class="header__cart" type="button" aria-label="Open cart">
+        <svg class="header__cart-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main">
+    <section class="contacts" id="contacts">
+      <div class="container contacts__container">
+        <header class="contacts__header">
+          <h1 class="contacts__title">Contacts</h1>
+        </header>
+
+        <article class="contact-card" data-fade-in>
+          <!-- Section 1: Phone numbers -->
+          <div class="contact-card__section">
+            <h2 class="contact-card__heading">Phone</h2>
+            <ul class="contact-card__list">
+              <li class="contact-card__item">
+                <span class="contact-card__label">North America:</span>
+                <a href="tel:+18773349468" class="contact-card__link">+1-877-334-9468</a>
+              </li>
+              <li class="contact-card__item">
+                <span class="contact-card__label">Outside North America:</span>
+                <a href="tel:+0016474789464" class="contact-card__link">+001-647-478-9464</a>
+              </li>
+              <li class="contact-card__item">
+                <span class="contact-card__label">Local Toronto and GTA:</span>
+                <a href="tel:+16474789464" class="contact-card__link">647-478-9464</a>
+              </li>
+            </ul>
+          </div>
+
+          <hr class="contact-card__divider">
+
+          <!-- Section 2: Email -->
+          <div class="contact-card__section">
+            <h2 class="contact-card__heading">Email</h2>
+            <a href="mailto:inquiry@torontocupcake.com" class="contact-card__email">inquiry@torontocupcake.com</a>
+          </div>
+
+          <hr class="contact-card__divider">
+
+          <!-- Section 3: Hours -->
+          <div class="contact-card__section">
+            <h2 class="contact-card__heading">Hours of operation</h2>
+            <ul class="contact-card__list contact-card__list--hours">
+              <li class="contact-card__item">
+                <span class="contact-card__label">Monday – Saturday:</span>
+                <span class="contact-card__value">7am – 10pm</span>
+              </li>
+              <li class="contact-card__item">
+                <span class="contact-card__label">Sunday:</span>
+                <span class="contact-card__value">7am – 10pm <em>(no pick-ups, deliveries for 2 dozen or more)</em></span>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__top">
+        <a href="https://wa.me/16474789464" class="footer__button" target="_blank" rel="noopener">WhatsApp order</a>
+
+        <div class="footer__contacts">
+          <div class="footer__socials" aria-label="Social networks">
+            <a href="#" class="footer__social-link" aria-label="Instagram">IG</a>
+            <a href="#" class="footer__social-link" aria-label="X">X</a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">YT</a>
+            <a href="#" class="footer__social-link" aria-label="Pinterest">P</a>
+            <a href="#" class="footer__social-link" aria-label="LinkedIn">In</a>
+          </div>
+
+          <a href="tel:+16474789464" class="footer__phone">647-478-9464</a>
+        </div>
+      </div>
+
+      <p class="footer__copyright">
+        © 2026 Toronto Cupcake. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script3.js"></script>
+</body>
+</html>
+
